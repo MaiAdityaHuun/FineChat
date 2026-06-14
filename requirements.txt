@@ -1,0 +1,6 @@
+streamlit==1.41.0
+newspaper3k==0.2.8
+python-dotenv==1.0.0
+aiohttp
+validators==0.21.0
+google-generativeai
